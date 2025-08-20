@@ -1,0 +1,21 @@
+{
+  "name": "project-management-tool",
+  "version": "1.0.0",
+  "description": "Internship Project: Project Management Tool (Express + SQLite + Socket.io)",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "db:init": "node scripts/init_db.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "better-sqlite3": "^9.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "socket.io": "^4.7.2",
+    "uuid": "^9.0.1"
+  }
+}
